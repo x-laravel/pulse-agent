@@ -46,6 +46,7 @@ Edit `.env`:
 APP_KEY=base64:...            # Generate with: php artisan key:generate --show
 PULSE_SERVER_NAME=my-server   # Name shown in the Pulse dashboard
 PULSE_SERVER_DIRECTORIES=/    # Colon-separated list of disk paths to monitor
+PULSE_SERVERS_ENABLED=true    # Set to false to monitor only the remote servers
 
 DB_HOST=your-mysql-host
 DB_PORT=3306

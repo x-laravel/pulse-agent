@@ -38,6 +38,7 @@ return [
     'recorders' => [
         // Local server metrics (the host running this container)
         Recorders\Servers::class => [
+            'enabled' => env('PULSE_SERVERS_ENABLED', true),
             'server_name' => env('PULSE_SERVER_NAME', gethostname()),
             'directories' => explode(':', env('PULSE_SERVER_DIRECTORIES', '/')),
         ],
