@@ -3,6 +3,7 @@
 /.nove
 /.vscode
 /vendor
+/src/vendor
 composer.lock
 .phpunit.result.cache
 .php_cs.cache
