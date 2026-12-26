@@ -29,7 +29,7 @@ The agent shares the same MySQL database as your Laravel app. No additional infr
 ## Requirements
 
 - Docker & Docker Compose
-- MySQL database with Pulse tables (see [pulse-oci-mysql](https://github.com/x-laravel/pulse-oci-mysql) for Oracle Cloud MySQL)
+- MySQL database with Pulse tables (see [laravel-pulse-md5-patch](https://github.com/weldist/laravel-pulse-md5-patch) for MySQL servers without a usable `MD5()`)
 - SSH key-based access to any remote servers you want to monitor
 
 ## Setup
@@ -148,9 +148,9 @@ pulse-agent/
 └── Dockerfile
 ```
 
-## Oracle Cloud MySQL
+## MySQL Without MD5()
 
-If you're using Oracle Cloud MySQL (OCI), the default Pulse migration uses generated columns which OCI does not support. Use [x-laravel/pulse-oci-mysql](https://packagist.org/packages/x-laravel/pulse-oci-mysql) instead of running Pulse's own migrations.
+Pulse's default migration builds `key_hash` as a generated column with `md5()`, which fails on MySQL 9.6+ without the Legacy Hashing component and on managed services such as Oracle Cloud MySQL. On these servers, run the migration from [weldist/laravel-pulse-md5-patch](https://packagist.org/packages/weldist/laravel-pulse-md5-patch) instead of Pulse's own.
 
 ## License
 

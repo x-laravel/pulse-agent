@@ -10,7 +10,7 @@ A minimal standalone Laravel application that collects server metrics and pushes
 - PHP ^8.4
 - Laravel ^12.0
 - Laravel Pulse ^1.0
-- x-laravel/pulse-oci-mysql ^1.0
+- weldist/laravel-pulse-md5-patch ^1.0
 - PHPUnit ^11.0|^12.0 (dev)
 
 ## Source Files (`src/app/`)

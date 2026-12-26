@@ -2,5 +2,5 @@
 
 return [
     Laravel\Pulse\PulseServiceProvider::class,
-    XLaravel\PulseOciMysql\PulseOciMysqlServiceProvider::class,
+    Weldist\Laravel\Pulse\Md5Patch\Md5PatchServiceProvider::class,
 ];
